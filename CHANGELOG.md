@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Bumped emukit dependency to 0.10.24
 * Bumped vcpkg revision used by the SDL frontend to 2025.10.17
 * Faster and more resilient CI builds through caching of native dependencies
-* Locked Rust and Web frontend dependency versions for reproducible builds
+* Locked Rust, Web frontend and CI tool versions for reproducible builds
 
 ### Fixed
 
