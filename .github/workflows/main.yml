@@ -74,7 +74,7 @@ jobs:
       - name: Run unit tests
         run: cargo test
       - name: Install wasm-pack
-        run: cargo install wasm-pack
+        run: cargo install wasm-pack --locked
       - name: Build WASM Web binary
         run: wasm-pack build --release --target=web --out-dir=frontends/web/lib -- --features wasm
       - name: Install Node.js ${{ matrix.node-version }}
@@ -131,7 +131,7 @@ jobs:
             vcpkg-${{ runner.os }}-${{ steps.distro.outputs.codename }}-${{ steps.vcpkg.outputs.rev }}-${{ matrix.rust-version }}-
             vcpkg-${{ runner.os }}-${{ steps.distro.outputs.codename }}-${{ steps.vcpkg.outputs.rev }}-
       - name: Install SDL dependencies
-        run: cd frontends/sdl && cargo install cargo-vcpkg && cargo vcpkg -v build
+        run: cd frontends/sdl && cargo install cargo-vcpkg --locked && cargo vcpkg -v build
       - name: Verify Rust code format
         run: cd frontends/sdl && cargo fmt --all -- --check
       - name: Verify Rust code linting

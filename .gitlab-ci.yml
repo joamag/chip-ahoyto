@@ -47,7 +47,7 @@ build-wasm:
     - rustup toolchain install $RUST_VERSION
     - rustup override set $RUST_VERSION
     - rustc --version
-    - cargo install wasm-pack
+    - cargo install wasm-pack --locked
     - wasm-pack build --release --target=web --out-dir=frontends/web/lib -- --features wasm
     - cd frontends/web && npm ci && npm run build && npm run lint
   artifacts:
