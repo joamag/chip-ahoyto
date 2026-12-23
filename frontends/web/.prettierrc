@@ -4,5 +4,5 @@
     "trailingComma": "none",
     "singleQuote": false,
     "tabWidth": 4,
-    "endOfLine": "crlf"
+    "endOfLine": "lf"
 }

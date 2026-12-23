@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Bumped vcpkg revision used by the SDL frontend to 2025.10.17
 * Faster and more resilient CI builds through caching of native dependencies
 * Locked Rust, Web frontend and CI tool dependency versions for reproducible builds
+* Line endings of the files normalized to LF
 
 ### Fixed
 
